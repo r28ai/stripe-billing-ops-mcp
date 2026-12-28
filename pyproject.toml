@@ -15,7 +15,7 @@ dependencies = ["charter-packs-mcp @ https://github.com/r28ai/charter-packs-mcp/
 
 [project.urls]
 Repository = "https://github.com/r28ai/stripe-billing-ops-mcp"
-Charter = "https://github.com/r28ai/charter"
+Charter = "https://github.com/nathanqueme/charter"
 Documentation = "https://docs.r28.ai/charter"
 
 [project.scripts]

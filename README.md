@@ -167,7 +167,7 @@ Name the server `billing`. A host builds each tool's name from that key, and a l
 
 ## Built with Charter
 
-Every tool here is a [Charter](https://github.com/r28ai/charter) declaration: a Pydantic schema saying where each field goes on the wire. Charter's runtime builds the request, attaches and refreshes the credential, and trims the response before the model reads it. It runs in your process, with no proxy and no telemetry.
+Every tool here is a [Charter](https://github.com/nathanqueme/charter) declaration: a Pydantic schema saying where each field goes on the wire. Charter's runtime builds the request, attaches and refreshes the credential, and trims the response before the model reads it. It runs in your process, with no proxy and no telemetry.
 
 The 37 tool schemas come to 32,273 tokens.
 
